@@ -19,3 +19,16 @@ The visualization will be made in a html document so it could be run in a browse
 
 Potential problems: 
 - The data is hard to load. Solution: contact provider of data so that it can be delivered in a seperate form.
+
+### Framing the problem
+
+The minimal viable product (MVP) should tell the message of the data: whether the expression of emotion by body language is changed over time. In order to do so, it contains the following elements.
+- Line graph which a seperate line for each of the emotion labels. A filter menu is included in order to improve clearity (30 lines is too much, so you can make a selection the emotions of interest).
+- A bubble cloud/ bar chart which shows the relative frequency of the different emotions of two specific time ranges, so two time periods could be compared (the user should be able to specify this ranges).
+
+If there is time left, the following function can be added (in order of priority).
+- A filter for genre
+- A specification of the body parts which belong to the tagged emotion. eg. if you click on sadness, a list of body parts is shown which were tagged with that emotion.
+- Details of the selected theater plays
+
+In order to create these function I will make use of the line chart and the bubble cloud of the D3 examples. The data is delivered in TSV files, each play a different file. The aim is to create one JSON file so it can easily be loaded to the tool. The dataset should be small enough to work properly. 
