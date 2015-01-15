@@ -6,3 +6,8 @@
 
 * Data load function implemented
 * Created line graph. Now able to show one emotion over time, with the flexibility to easily select the different emotions and emotionlevels.
+
+## 15-1
+
+* Changed format to store data. Before, the data was loaded in and calculations were performed on original data. When performing multiple calculations, this caused troubles. Now, necessary data is extracted from original data and stored in JSON format. Calculations are performed on those data, and the orininal data stays intact and does not have to be loaded in again.
+* Added function to calculate relative frequency (so first count total and later calculate percentage).
