@@ -16,3 +16,9 @@
 
 * All data can now be plotted in line graph. All data is stored in JSON format, so it can easily be accessed. 
 * Added bullit points on line graph and made line more transparant to stress that the data is not continue, but categories over time. 
+
+## 19-1
+
+* Added interactive legend with colors
+* Changed the calculation of the domains (was not functioning correctly). Now it calculates the domain of all data in stead of the domain of the latest data in the loop.
+* Line graph now functioning. One point to improve: Y-axis should adjust automatically to the variables which are active.
