@@ -22,3 +22,11 @@
 * Added interactive legend with colors
 * Changed the calculation of the domains (was not functioning correctly). Now it calculates the domain of all data in stead of the domain of the latest data in the loop.
 * Line graph now functioning. One point to improve: Y-axis should adjust automatically to the variables which are active.
+
+## 21-1
+
+* Added bubblegraph
+* Fixed coloring
+* Made it work for single year data
+
+* next time, make it work for data of multiple years.
