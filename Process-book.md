@@ -30,3 +30,9 @@
 * Made it work for single year data
 
 * next time, make it work for data of multiple years.
+
+## 22-1
+
+* Added wordcloud. Only hardcoded
+* Bubblegraph working for multiple years. Still needs input
+* Axes adjust to selected lines. However, plotted lines do not scale with changing axe. Have to change functions so that line and dots wait to be plotted after they are selected in stead of plotting beforehand and hiding the lines.
