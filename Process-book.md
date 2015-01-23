@@ -42,8 +42,8 @@
 * Wordcloud adjusting to chosen emotion in bubble graph. 
 * E-mailed eScience center with MVP for feedback
 * Possible things to do:
-1. Line scale with axes
-2. Input years for bubble graph
-3. Design web page and add background information
-4. Background information
-5. Filter for emotionLevel
+- Line scale with axes
+- Input years for bubble graph
+- Design web page and add background information
+- Background information
+- Filter for emotionLevel
