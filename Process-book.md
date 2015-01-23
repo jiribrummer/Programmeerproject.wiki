@@ -36,3 +36,14 @@
 * Added wordcloud. Only hardcoded
 * Bubblegraph working for multiple years. Still needs input
 * Axes adjust to selected lines. However, plotted lines do not scale with changing axe. Have to change functions so that line and dots wait to be plotted after they are selected in stead of plotting beforehand and hiding the lines.
+
+## 23-1
+
+* Wordcloud adjusting to chosen emotion in bubble graph. 
+* E-mailed eScience center with MVP for feedback
+* Possible things to do:
+1. Line scale with axes
+2. Input years for bubble graph
+3. Design web page and add background information
+4. Background information
+5. Filter for emotionLevel
