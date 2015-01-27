@@ -47,3 +47,10 @@
 - Design web page and add background information
 - Background information
 - Filter for emotionLevel
+
+## 27-1
+
+* Fixed scaling of the line graph. It is now working properly
+* Changed wordcloud rotation. Now less rotation to improve readability
+
+* Todo: Load new, bigger dataset to make sure it works and implement input years for bubble graphs
