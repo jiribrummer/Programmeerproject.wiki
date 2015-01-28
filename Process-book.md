@@ -58,3 +58,16 @@
 ## 28-1
 
 * Implementation of new dataset works. 
+
+* Added brush to select time for bubble clouds to compare 2 periods. 
+* Wordcloud responding when changing period
+* Partly cleaned up code
+
+* To do: Cleane up rest of code, use code review
+* Close issues
+* Clean up repository
+* Fix readme file, with license
+* Fix layout, including a bar which shows which periods are selected
+
+* When time left: Include emolevels/ tooltips / background information
+
