@@ -54,3 +54,7 @@
 * Changed wordcloud rotation. Now less rotation to improve readability
 
 * Todo: Load new, bigger dataset to make sure it works and implement input years for bubble graphs
+
+## 28-1
+
+* Implementation of new dataset works. 
